@@ -1,41 +1,94 @@
 {
- "ts": "2026-12-30T23:47:17.642901+00:00",
+ "ts": "2026-12-30T23:53:39.371221+00:00",
  "books": {
   "LL1": {
-   "equity": 2000.0,
    "cash": 2000.0,
+   "position_equity": 0.0,
+   "total": 2000.0,
+   "unrealized": 0.0,
+   "immediately_realizable": 2000.0,
    "open": 0,
    "liqs": 0,
-   "trades": 0
+   "trades": 0,
+   "totals": {
+    "fees": 0.0,
+    "funding": 0.0,
+    "slippage": 0.0,
+    "gross_pnl": 0.0,
+    "net_pnl": 0.0
+   }
   },
   "LL2": {
-   "equity": 2000.0,
    "cash": 2000.0,
+   "position_equity": 0.0,
+   "total": 2000.0,
+   "unrealized": 0.0,
+   "immediately_realizable": 2000.0,
    "open": 0,
    "liqs": 0,
-   "trades": 0
+   "trades": 0,
+   "totals": {
+    "fees": 0.0,
+    "funding": 0.0,
+    "slippage": 0.0,
+    "gross_pnl": 0.0,
+    "net_pnl": 0.0
+   }
   },
   "LL3": {
-   "equity": 1999.92,
    "cash": 1599.4,
+   "position_equity": 397.23,
+   "total": 1996.63,
+   "unrealized": -2.77,
+   "immediately_realizable": 1996.63,
    "open": 1,
    "liqs": 0,
-   "trades": 0
+   "trades": 0,
+   "totals": {
+    "fees": 0.0,
+    "funding": 0.0,
+    "slippage": 0.0,
+    "gross_pnl": 0.0,
+    "net_pnl": 0.0
+   }
   },
   "LL4": {
-   "equity": 2000.0,
    "cash": 2000.0,
+   "position_equity": 0.0,
+   "total": 2000.0,
+   "unrealized": 0.0,
+   "immediately_realizable": 2000.0,
    "open": 0,
    "liqs": 0,
-   "trades": 0
+   "trades": 0,
+   "totals": {
+    "fees": 0.0,
+    "funding": 0.0,
+    "slippage": 0.0,
+    "gross_pnl": 0.0,
+    "net_pnl": 0.0
+   }
   },
   "LL5": {
-   "equity": 2000.0,
    "cash": 2000.0,
+   "position_equity": 0.0,
+   "total": 2000.0,
+   "unrealized": 0.0,
+   "immediately_realizable": 2000.0,
    "open": 0,
    "liqs": 0,
-   "trades": 0
+   "trades": 0,
+   "totals": {
+    "fees": 0.0,
+    "funding": 0.0,
+    "slippage": 0.0,
+    "gross_pnl": 0.0,
+    "net_pnl": 0.0
+   }
   }
  },
- "total_equity": 9999.92
+ "total_equity": 9996.63,
+ "total_net_pnl": 0.0,
+ "total_fees": 0.0,
+ "total_funding": 0.0
 }

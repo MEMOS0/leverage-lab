@@ -5,5 +5,13 @@
  "positions": [],
  "trades": [],
  "liquidations": [],
- "created": "2026-12-30T23:43:58.849165+00:00"
+ "created": "2026-12-30T23:43:58.849165+00:00",
+ "engine": "v2-migrated",
+ "totals": {
+  "fees": 0.0,
+  "funding": 0.0,
+  "slippage": 0.0,
+  "gross_pnl": 0.0,
+  "net_pnl": 0.0
+ }
 }

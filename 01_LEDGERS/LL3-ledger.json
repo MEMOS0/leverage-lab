@@ -16,10 +16,28 @@
    "fees_paid": 0.6,
    "funding_paid": 0.0,
    "reason": "funding-carry -9.4bp/8h",
-   "last_funding_ts": 1798674245.3332999
+   "last_funding_ts": 1798674245.3332999,
+   "funding_settled": 0.0,
+   "engine_version": "v1-opened",
+   "base_sz": 7.64319838767097,
+   "fees_open": 0.6,
+   "slippage_open": 0.0,
+   "mmr_at_open": 0.0065,
+   "tier_at_open": 1,
+   "open_ts": 1798674245.333284,
+   "next_funding_time": 1798704000000,
+   "funding_interval_h": 8.0
   }
  ],
  "trades": [],
  "liquidations": [],
- "created": "2026-12-30T23:43:58.848434+00:00"
+ "created": "2026-12-30T23:43:58.848434+00:00",
+ "engine": "v2-migrated",
+ "totals": {
+  "fees": 0.0,
+  "funding": 0.0,
+  "slippage": 0.0,
+  "gross_pnl": 0.0,
+  "net_pnl": 0.0
+ }
 }

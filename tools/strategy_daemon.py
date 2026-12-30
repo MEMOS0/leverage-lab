@@ -3,7 +3,7 @@ All decisions logged with reasoning. Losses never hidden.
 """
 import sys, os, json, time, statistics
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import leverage_engine as le
+import leverage_engine_v2 as le
 import feed
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -74,7 +74,10 @@ def scan_entries(book, led, px, ctx):
             if move <= -1.2: sig.append((s,'long',15,120,f'cascade-fade {round(move,2)}%/5m'))
     elif book=='LL3':
         # funding harvest: long negative-funding assets, 3x, $400 margin
-        fmap = le.latest_funding()
+        fmap = {}
+        for s in ['TAO','ALGO','STRK','ADA','DOT','NEAR','ZEC']:
+            try: fmap[s] = le.funding_info(s)['rate']*10000*8/ (le.funding_info(s)['interval_h'] or 8)
+            except Exception: pass
         neg = sorted([(v,s) for s,v in fmap.items() if v < -2])
         if neg and not led['positions']:
             v,s = neg[0]
@@ -101,12 +104,15 @@ def scan_entries(book, led, px, ctx):
     return sig
 
 def cycle():
-    px = feed.prices()
+    px = {}
+    for s in feed.SYMS:
+        try: px[s] = le.swap_ticker(s)
+        except Exception: pass
     if not px: return
     ctx = {'c15': {}, 'h1': {}}
     for s in feed.SYMS:
-        ctx['c15'][s] = feed.candles(s,'1m',20)
-        ctx['h1'][s] = feed.candles(s,'1h',30)
+        ctx['c15'][s] = le.swap_candles(s,'1m',20)
+        ctx['h1'][s] = le.swap_candles(s,'1h',30)
     for b in BOOKS:
         led = le.load_ledger(b)
         closed = manage_exits(led, px, b)

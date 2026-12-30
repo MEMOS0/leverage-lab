@@ -1,0 +1,68 @@
+{
+ "results": [
+  [
+   "T1 10x liq below entry",
+   true
+  ],
+  [
+   "T1 10x liq in sane band 44k-46k",
+   true
+  ],
+  [
+   "T1 dynamic check above liq not liquidated",
+   true
+  ],
+  [
+   "T1 dynamic check below liq liquidated",
+   true
+  ],
+  [
+   "T2 100x liq within 1% of entry",
+   true
+  ],
+  [
+   "T3 TAO 100x rejected (max 50x)",
+   true
+  ],
+  [
+   "T4 positive funding costs long",
+   true
+  ],
+  [
+   "T4 negative funding pays long (cost negative)",
+   true
+  ],
+  [
+   "T5 flat trade gross near zero",
+   true
+  ],
+  [
+   "T5 flat trade net negative (fees+slip)",
+   true
+  ],
+  [
+   "T5 net = gross - costs identity",
+   true
+  ],
+  [
+   "T6 ledger lock contextmanager",
+   true
+  ],
+  [
+   "T7 funding time on 8h boundary",
+   true
+  ],
+  [
+   "T7 interval positive",
+   true
+  ],
+  [
+   "T8 migrated base_sz",
+   true
+  ],
+  [
+   "T8 migrated funding time tracked",
+   true
+  ]
+ ]
+}
