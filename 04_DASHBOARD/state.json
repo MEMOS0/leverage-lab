@@ -1,12 +1,12 @@
 {
- "ts": "2026-12-31T01:47:57.428518+00:00",
+ "ts": "2026-12-31T03:47:50.252859+00:00",
  "books": {
   "LL1": {
    "cash": 1547.75,
-   "position_equity": 435.33,
-   "total": 1983.08,
-   "unrealized": -14.67,
-   "immediately_realizable": 1983.08,
+   "position_equity": 478.8,
+   "total": 2026.55,
+   "unrealized": 28.8,
+   "immediately_realizable": 2026.55,
    "open": 3,
    "liqs": 0,
    "trades": 0,
@@ -20,10 +20,10 @@
   },
   "LL2": {
    "cash": 1879.1,
-   "position_equity": 129.52,
-   "total": 2008.62,
-   "unrealized": 9.52,
-   "immediately_realizable": 2008.62,
+   "position_equity": 250.56,
+   "total": 2129.66,
+   "unrealized": 130.56,
+   "immediately_realizable": 2129.66,
    "open": 1,
    "liqs": 0,
    "trades": 0,
@@ -37,10 +37,10 @@
   },
   "LL3": {
    "cash": 1599.4,
-   "position_equity": 394.33,
-   "total": 1993.73,
-   "unrealized": -5.67,
-   "immediately_realizable": 1993.73,
+   "position_equity": 391.12,
+   "total": 1990.52,
+   "unrealized": -8.88,
+   "immediately_realizable": 1990.52,
    "open": 1,
    "liqs": 0,
    "trades": 0,
@@ -87,7 +87,7 @@
    }
   }
  },
- "total_equity": 9972.44,
+ "total_equity": 10133.74,
  "total_net_pnl": 0.0,
  "total_fees": 4.15,
  "total_funding": 0.0
