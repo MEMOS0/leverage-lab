@@ -1,8 +1,30 @@
 {
  "book": "LL2",
- "cash": 2230.9554528928034,
+ "cash": 2110.0554528928033,
  "start": 2000.0,
- "positions": [],
+ "positions": [
+  {
+   "id": "LL2-11",
+   "sym": "STRK",
+   "side": "long",
+   "leverage": 15,
+   "margin": 120,
+   "notional": 1800,
+   "base_sz": 21980.70582488704,
+   "entry": 0.0819088347,
+   "opened": "2026-12-31T14:19:35.620493+00:00",
+   "open_ts": 1798726775.6205099,
+   "fees_open": 0.9,
+   "slippage_open": 0.414,
+   "funding_settled": 0.0,
+   "reason": "cascade-fade -1.54%/5m",
+   "engine_version": "v2",
+   "mmr_at_open": 0.0065,
+   "tier_at_open": 1,
+   "next_funding_time": 1798747200000,
+   "funding_interval_h": 4.0
+  }
+ ],
  "trades": [
   {
    "id": "LL2-1",
@@ -299,9 +321,9 @@
  "created": "2026-12-30T23:43:58.847970+00:00",
  "engine": "v2-migrated",
  "totals": {
-  "fees": 18.0,
+  "fees": 18.9,
   "funding": 0.0,
-  "slippage": 8.279999999999998,
+  "slippage": 8.693999999999997,
   "gross_pnl": 250.61145289280398,
   "net_pnl": 229.299452892804
  }

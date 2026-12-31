@@ -1,8 +1,30 @@
 {
  "book": "LL4",
- "cash": 1974.0104033000005,
+ "cash": 1953.0104033000005,
  "start": 2000.0,
- "positions": [],
+ "positions": [
+  {
+   "id": "LL4-3",
+   "sym": "SOL",
+   "side": "long",
+   "leverage": 100,
+   "margin": 20,
+   "notional": 2000,
+   "base_sz": 31.77124702144559,
+   "entry": 62.968885,
+   "opened": "2026-12-31T14:30:59.761375+00:00",
+   "open_ts": 1798727459.76139,
+   "fees_open": 1.0,
+   "slippage_open": 0.6000000000000001,
+   "funding_settled": 0.0,
+   "reason": "degen-burst 0.56%/3m",
+   "engine_version": "v2",
+   "mmr_at_open": 0.004,
+   "tier_at_open": 1,
+   "next_funding_time": 1798761600000,
+   "funding_interval_h": 8.0
+  }
+ ],
  "trades": [],
  "liquidations": [
   {
@@ -63,9 +85,9 @@
  "created": "2026-12-30T23:43:58.848796+00:00",
  "engine": "v2-migrated",
  "totals": {
-  "fees": 2.0,
+  "fees": 3.0,
   "funding": 0.0,
-  "slippage": 1.2000000000000002,
+  "slippage": 1.8000000000000003,
   "gross_pnl": -21.999999999999574,
   "net_pnl": -11.994798349999899
  }
