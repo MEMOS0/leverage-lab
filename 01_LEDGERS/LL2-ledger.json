@@ -1,30 +1,8 @@
 {
  "book": "LL2",
- "cash": 2069.9064258671506,
+ "cash": 2219.4165523359943,
  "start": 2000.0,
- "positions": [
-  {
-   "id": "LL2-9",
-   "sym": "STRK",
-   "side": "long",
-   "leverage": 15,
-   "margin": 120,
-   "notional": 1800,
-   "base_sz": 22164.758034724786,
-   "entry": 0.0812286783,
-   "opened": "2026-12-31T10:30:55.442844+00:00",
-   "open_ts": 1798713055.442866,
-   "fees_open": 0.9,
-   "slippage_open": 0.414,
-   "funding_settled": 0.0,
-   "reason": "cascade-fade -1.28%/5m",
-   "engine_version": "v2",
-   "mmr_at_open": 0.0065,
-   "tier_at_open": 1,
-   "next_funding_time": 1798732800000,
-   "funding_interval_h": 4.0
-  }
- ],
+ "positions": [],
  "trades": [
   {
    "id": "LL2-1",
@@ -257,16 +235,45 @@
    "slippage_total": 0.828,
    "funding_total": 0.0,
    "close_reason": "tp +1.5%"
+  },
+  {
+   "id": "LL2-9",
+   "sym": "STRK",
+   "side": "long",
+   "leverage": 15,
+   "margin": 120,
+   "notional": 1800,
+   "base_sz": 22164.758034724786,
+   "entry": 0.0812286783,
+   "opened": "2026-12-31T10:30:55.442844+00:00",
+   "open_ts": 1798713055.442866,
+   "fees_open": 0.9,
+   "slippage_open": 0.414,
+   "funding_settled": 0.0,
+   "reason": "cascade-fade -1.28%/5m",
+   "engine_version": "v2",
+   "mmr_at_open": 0.0065,
+   "tier_at_open": 1,
+   "next_funding_time": 1798732800000,
+   "funding_interval_h": 4.0,
+   "closed": "2026-12-31T11:00:51.144124+00:00",
+   "exit": 0.0826009974,
+   "gross_pnl": 30.4101,
+   "net_pnl": 28.6101,
+   "fees_total": 1.8,
+   "slippage_total": 0.828,
+   "funding_total": 0.0,
+   "close_reason": "tp +1.5%"
   }
  ],
  "liquidations": [],
  "created": "2026-12-30T23:43:58.847970+00:00",
  "engine": "v2-migrated",
  "totals": {
-  "fees": 15.300000000000004,
+  "fees": 16.200000000000003,
   "funding": 0.0,
-  "slippage": 7.0379999999999985,
-  "gross_pnl": 206.86242586715144,
-  "net_pnl": 189.15042586715143
+  "slippage": 7.451999999999998,
+  "gross_pnl": 237.27255233599502,
+  "net_pnl": 217.76055233599502
  }
 }
