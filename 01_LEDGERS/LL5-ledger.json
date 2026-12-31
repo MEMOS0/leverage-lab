@@ -1,6 +1,6 @@
 {
  "book": "LL5",
- "cash": 1802.423832313133,
+ "cash": 1651.8238323131332,
  "start": 2000.0,
  "positions": [
   {
@@ -23,6 +23,27 @@
    "tier_at_open": 1,
    "next_funding_time": 1798732800000,
    "funding_interval_h": 8.0
+  },
+  {
+   "id": "LL5-3",
+   "sym": "STRK",
+   "side": "long",
+   "leverage": 8,
+   "margin": 150,
+   "notional": 1200,
+   "base_sz": 15245.8391563969,
+   "entry": 0.07872700136,
+   "opened": "2026-12-31T10:00:16.913614+00:00",
+   "open_ts": 1798711216.913632,
+   "fees_open": 0.6,
+   "slippage_open": 0.25920000000000004,
+   "funding_settled": 0.0,
+   "reason": "violence-revert r1 -2.61 r24 +22.4",
+   "engine_version": "v2",
+   "mmr_at_open": 0.0065,
+   "tier_at_open": 1,
+   "next_funding_time": 1798732800000,
+   "funding_interval_h": 4.0
   }
  ],
  "trades": [
@@ -60,9 +81,9 @@
  "created": "2026-12-31T04:38:03.162648+00:00",
  "engine": "v2",
  "totals": {
-  "fees": 1.7999999999999998,
+  "fees": 2.4,
   "funding": 0,
-  "slippage": 0.7776000000000001,
+  "slippage": 1.0368000000000002,
   "gross_pnl": -45.77616768686718,
   "net_pnl": -46.976167686867186
  },
