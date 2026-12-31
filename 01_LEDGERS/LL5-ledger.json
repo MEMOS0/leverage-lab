@@ -1,16 +1,38 @@
 {
  "book": "LL5",
- "cash": 2000.0,
+ "cash": 1849.4,
  "start": 2000.0,
- "positions": [],
+ "positions": [
+  {
+   "id": "LL5-1",
+   "sym": "ALGO",
+   "side": "long",
+   "leverage": 8,
+   "margin": 150,
+   "notional": 1200,
+   "base_sz": 10309.278350515464,
+   "entry": 0.1164251424,
+   "opened": "2026-12-31T07:08:12.835206+00:00",
+   "open_ts": 1798700892.8352215,
+   "fees_open": 0.6,
+   "slippage_open": 0.25920000000000004,
+   "funding_settled": 0.0,
+   "reason": "violence-revert r1 -2.35 r24 +1.4",
+   "engine_version": "v2",
+   "mmr_at_open": 0.0065,
+   "tier_at_open": 1,
+   "next_funding_time": 1798732800000,
+   "funding_interval_h": 8.0
+  }
+ ],
  "trades": [],
  "liquidations": [],
  "created": "2026-12-31T04:38:03.162648+00:00",
  "engine": "v2",
  "totals": {
-  "fees": 0,
+  "fees": 0.6,
   "funding": 0,
-  "slippage": 0,
+  "slippage": 0.25920000000000004,
   "gross_pnl": 0,
   "net_pnl": 0
  },
