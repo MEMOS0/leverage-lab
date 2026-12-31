@@ -1,0 +1,1 @@
+{"book": "LL5", "cash": 2000.0, "start": 2000.0, "positions": [], "trades": [], "liquidations": [], "created": "2026-12-31T04:38:03.162648+00:00", "engine": "v2", "totals": {"fees": 0, "funding": 0, "slippage": 0, "gross_pnl": 0, "net_pnl": 0}, "reinit_reason": "null-byte corruption from system restart mid-write; no positions/trades existed, lossless"}

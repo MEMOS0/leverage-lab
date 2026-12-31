@@ -27,9 +27,16 @@ SLIP_BASE = 0.0002
 def nowiso():
     return datetime.datetime.now(datetime.UTC).isoformat()
 
-def httpget(url):
+def httpget(url, retries=3):
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
-    return json.loads(urllib.request.urlopen(req, timeout=12).read())
+    last = None
+    for _ in range(retries):
+        try:
+            return json.loads(urllib.request.urlopen(req, timeout=12).read())
+        except Exception as e:
+            last = e
+            time.sleep(0.6)
+    raise last
 
 # ---------- market data (SWAP) ----------
 def swap_ticker(sym):
@@ -113,7 +120,22 @@ def ledger_lock(book):
 def load_ledger(book):
     p = os.path.join(LEDGERS, f'{book}-ledger.json')
     if os.path.exists(p):
-        with open(p) as f: return json.load(f)
+        try:
+            with open(p) as f:
+                data = json.load(f)
+            # rotating backup of last-good
+            try:
+                with open(p + '.lastgood', 'w') as bf:
+                    json.dump(data, bf)
+            except Exception:
+                pass
+            return data
+        except Exception:
+            bak = p + '.lastgood'
+            if os.path.exists(bak):
+                with open(bak) as f:
+                    return json.load(f)
+            raise
     return {'book': book, 'cash': 2000.0, 'start': 2000.0, 'positions': [], 'trades': [],
             'liquidations': [], 'created': nowiso(), 'engine': 'v2',
             'totals': {'fees': 0.0, 'funding': 0.0, 'slippage': 0.0, 'gross_pnl': 0.0, 'net_pnl': 0.0}}

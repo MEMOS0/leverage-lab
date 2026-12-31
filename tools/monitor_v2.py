@@ -78,6 +78,7 @@ def cycle(gap_recovery=False):
     px, mk = prices_marks(sorted(syms_needed) or ['BTC'])
     state = {'ts': le.nowiso(), 'books': {}}
     for b in BOOKS:
+      try:
         with le.ledger_lock(b):
             led = le.migrate_v1(le.load_ledger(b))
             # funding settlement at real timestamps
@@ -99,6 +100,8 @@ def cycle(gap_recovery=False):
                                  'liqs': len(led['liquidations']), 'trades': len(led['trades']),
                                  'totals': led['totals']}
             le.save_ledger(b, led)
+      except Exception as e:
+        print('book err', b, type(e).__name__, str(e)[:80], flush=True)
     state['total_equity'] = round(sum(v['total'] for v in state['books'].values()), 2)
     state['total_net_pnl'] = round(sum(v['totals']['net_pnl'] for v in state['books'].values()), 2)
     state['total_fees'] = round(sum(v['totals']['fees'] for v in state['books'].values()), 2)
