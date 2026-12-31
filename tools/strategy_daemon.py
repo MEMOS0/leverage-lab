@@ -129,7 +129,7 @@ def cycle():
             if pos:
                 log_ev({'ts': le.nowiso(), 'type':'open', 'book': b, 'sym': s, 'side': side,
                         'leverage': lvl, 'margin': margin, 'entry': round(pos['entry'],6),
-                        'liq': round(pos['liq'],6), 'reason': reason})
+                        'liq_est': round(le.est_liq_price(pos),6), 'reason': reason})
         le.save_ledger(b, led)
 
 if __name__ == '__main__':
