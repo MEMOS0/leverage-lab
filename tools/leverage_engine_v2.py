@@ -342,6 +342,8 @@ def liquidate_position(led, pos, mark, when=None):
     liq_fee = notional_now * LIQ_FEE_RATE
     loss = pos['margin']
     led['totals']['gross_pnl'] += u
+    residual_est = max(pos['margin'] + u - liq_fee, 0)
+    led['totals']['net_pnl'] += residual_est - pos['margin']  # economic net of liquidation: what comes back minus what was put in
     rec = dict(pos)
     rec.update({'liquidated_at': when or nowiso(), 'liq_mark': mark,
                 'margin_lost': round(loss, 4), 'upl_at_liq': round(u, 4),
