@@ -104,6 +104,14 @@ def cycle(gap_recovery=False):
         print('book err', b, type(e).__name__, str(e)[:80], flush=True)
     state['total_equity'] = round(sum(v['total'] for v in state['books'].values()), 2)
     state['total_net_pnl'] = round(sum(v['totals']['net_pnl'] for v in state['books'].values()), 2)
+    # artifact-adjusted view (sidecar registry; history never rewritten)
+    try:
+        reg = json.load(open(os.path.join(BASE,'01_LEDGERS','artifact-registry.json')))
+        excess = sum(a.get('excess',0) for a in reg.get('artifacts',[]))
+        state['artifact_excess'] = round(excess,2)
+        state['total_equity_ex_artifact'] = round(state['total_equity'] - excess, 2)
+    except Exception:
+        pass
     state['total_fees'] = round(sum(v['totals']['fees'] for v in state['books'].values()), 2)
     state['total_funding'] = round(sum(v['totals']['funding'] for v in state['books'].values()), 2)
     json.dump(state, open(os.path.join(BASE,'04_DASHBOARD','state.json'),'w'), indent=1)

@@ -1,0 +1,12 @@
+{
+ "artifacts": [
+  {
+   "trade_id": "LL2-1",
+   "type": "exit-daemon-downtime",
+   "recorded_net": 151.83,
+   "honest_counterfactual_net": 24.83,
+   "excess": 127.0,
+   "note": "tp trigger hit 01:40 but exit executed 05:02 due to close-logging crash; fill executable but strategy-unrepresentative"
+  }
+ ]
+}
