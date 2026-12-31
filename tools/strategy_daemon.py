@@ -118,7 +118,7 @@ def cycle():
         closed = manage_exits(led, px, b)
         for tr in closed:
             log_ev({'ts': le.nowiso(), 'type':'close', 'book': b, 'sym': tr['sym'],
-                    'pnl': round(tr['pnl'],2), 'reason': tr['close_reason'], 'ret_pct_margin': round(tr['pnl']/tr['margin']*100,1)})
+                    'net_pnl': round(tr['net_pnl'],2), 'reason': tr['close_reason'], 'ret_pct_margin': round(tr['net_pnl']/tr['margin']*100,1)})
         sigs = scan_entries(b, led, px, ctx)
         for (s,side,lvl,margin,reason) in sigs[:1]:  # max 1 entry per cycle per book
             if s not in px: continue
