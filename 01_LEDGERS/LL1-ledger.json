@@ -1,6 +1,6 @@
 {
  "book": "LL1",
- "cash": 1787.1934527967428,
+ "cash": 1636.4434527967428,
  "start": 2000.0,
  "positions": [
   {
@@ -20,6 +20,27 @@
    "reason": "mom15 +3.58%",
    "engine_version": "v2",
    "mmr_at_open": 0.004,
+   "tier_at_open": 1,
+   "next_funding_time": 1798732800000,
+   "funding_interval_h": 8.0
+  },
+  {
+   "id": "LL1-5",
+   "sym": "NEAR",
+   "side": "short",
+   "leverage": 10,
+   "margin": 150,
+   "notional": 1500,
+   "base_sz": 572.5190839694657,
+   "entry": 2.6194236,
+   "opened": "2026-12-31T05:36:09.410113+00:00",
+   "open_ts": 1798695369.4101305,
+   "fees_open": 0.75,
+   "slippage_open": 0.33000000000000007,
+   "funding_settled": 0.0,
+   "reason": "mom15 -1.02%",
+   "engine_version": "v2",
+   "mmr_at_open": 0.0065,
    "tier_at_open": 1,
    "next_funding_time": 1798732800000,
    "funding_interval_h": 8.0
@@ -118,9 +139,9 @@
  "created": "2026-12-30T23:43:58.847239+00:00",
  "engine": "v2-migrated",
  "totals": {
-  "fees": 5.25,
+  "fees": 6.0,
   "funding": 0.0,
-  "slippage": 2.3100000000000005,
+  "slippage": 2.6400000000000006,
   "gross_pnl": -56.566547203257045,
   "net_pnl": -63.04654720325705
  }
