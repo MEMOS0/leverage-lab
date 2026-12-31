@@ -100,7 +100,15 @@ def scan_entries(book, led, px, ctx):
             r1 = (last['c']/last['o']-1)*100
             r24 = (last['c']/h[-25]['o']-1)*100
             if r1 <= -2.0 and r24 > 0:
-                sig.append((s,'long',8,150,f'violence-revert r1 {round(r1,2)} r24 +{round(r24,1)}'))
+                # execution-quality guards (bugfix, not strategy change):
+                # 1) freshness: enter only within 20min of the violence candle close
+                # 2) no chasing: skip if price already reverted >1% above print close (edge gone)
+                close_ms = last['ts'] + 3600000
+                fresh = (time.time()*1000 - close_ms) <= 1200000
+                cur = px.get(s)
+                not_chasing = cur is not None and cur <= last['c']*1.01
+                if fresh and not_chasing:
+                    sig.append((s,'long',8,150,f'violence-revert r1 {round(r1,2)} r24 +{round(r24,1)}'))
     return sig
 
 def cycle():
