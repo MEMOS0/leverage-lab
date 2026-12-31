@@ -1,46 +1,46 @@
 {
- "ts": "2026-12-31T01:00:59.780529+00:00",
+ "ts": "2026-12-31T01:47:57.428518+00:00",
  "books": {
   "LL1": {
-   "cash": 2000.0,
-   "position_equity": 0.0,
-   "total": 2000.0,
-   "unrealized": 0.0,
-   "immediately_realizable": 2000.0,
-   "open": 0,
+   "cash": 1547.75,
+   "position_equity": 435.33,
+   "total": 1983.08,
+   "unrealized": -14.67,
+   "immediately_realizable": 1983.08,
+   "open": 3,
    "liqs": 0,
    "trades": 0,
    "totals": {
-    "fees": 0.0,
+    "fees": 2.25,
     "funding": 0.0,
-    "slippage": 0.0,
+    "slippage": 0.9900000000000002,
     "gross_pnl": 0.0,
     "net_pnl": 0.0
    }
   },
   "LL2": {
-   "cash": 2000.0,
-   "position_equity": 0.0,
-   "total": 2000.0,
-   "unrealized": 0.0,
-   "immediately_realizable": 2000.0,
-   "open": 0,
+   "cash": 1879.1,
+   "position_equity": 129.52,
+   "total": 2008.62,
+   "unrealized": 9.52,
+   "immediately_realizable": 2008.62,
+   "open": 1,
    "liqs": 0,
    "trades": 0,
    "totals": {
-    "fees": 0.0,
+    "fees": 0.9,
     "funding": 0.0,
-    "slippage": 0.0,
+    "slippage": 0.414,
     "gross_pnl": 0.0,
     "net_pnl": 0.0
    }
   },
   "LL3": {
    "cash": 1599.4,
-   "position_equity": 418.94,
-   "total": 2018.34,
-   "unrealized": 18.94,
-   "immediately_realizable": 2018.34,
+   "position_equity": 394.33,
+   "total": 1993.73,
+   "unrealized": -5.67,
+   "immediately_realizable": 1993.73,
    "open": 1,
    "liqs": 0,
    "trades": 0,
@@ -53,19 +53,19 @@
    }
   },
   "LL4": {
-   "cash": 2000.0,
+   "cash": 1987.01,
    "position_equity": 0.0,
-   "total": 2000.0,
+   "total": 1987.01,
    "unrealized": 0.0,
-   "immediately_realizable": 2000.0,
+   "immediately_realizable": 1987.01,
    "open": 0,
-   "liqs": 0,
+   "liqs": 1,
    "trades": 0,
    "totals": {
-    "fees": 0.0,
+    "fees": 1.0,
     "funding": 0.0,
-    "slippage": 0.0,
-    "gross_pnl": 0.0,
+    "slippage": 0.6000000000000001,
+    "gross_pnl": -10.999999999999677,
     "net_pnl": 0.0
    }
   },
@@ -87,8 +87,8 @@
    }
   }
  },
- "total_equity": 10018.34,
+ "total_equity": 9972.44,
  "total_net_pnl": 0.0,
- "total_fees": 0.0,
+ "total_fees": 4.15,
  "total_funding": 0.0
 }

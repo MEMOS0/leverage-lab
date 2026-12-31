@@ -1,6 +1,6 @@
 {
  "book": "LL1",
- "cash": 1849.25,
+ "cash": 1547.75,
  "start": 2000.0,
  "positions": [
   {
@@ -23,6 +23,48 @@
    "tier_at_open": 1,
    "next_funding_time": 1798732800000,
    "funding_interval_h": 8.0
+  },
+  {
+   "id": "LL1-2",
+   "sym": "ZEC",
+   "side": "short",
+   "leverage": 10,
+   "margin": 150,
+   "notional": 1500,
+   "base_sz": 1.5086293599388503,
+   "entry": 994.0612583999999,
+   "opened": "2026-12-31T01:14:16.855238+00:00",
+   "open_ts": 1798679656.8552537,
+   "fees_open": 0.75,
+   "slippage_open": 0.33000000000000007,
+   "funding_settled": 0.0,
+   "reason": "mom15 -0.89%",
+   "engine_version": "v2",
+   "mmr_at_open": 0.004,
+   "tier_at_open": 1,
+   "next_funding_time": 1798732800000,
+   "funding_interval_h": 8.0
+  },
+  {
+   "id": "LL1-3",
+   "sym": "NEAR",
+   "side": "long",
+   "leverage": 10,
+   "margin": 150,
+   "notional": 1500,
+   "base_sz": 574.4925315970892,
+   "entry": 2.6115744200000006,
+   "opened": "2026-12-31T01:19:58.505113+00:00",
+   "open_ts": 1798679998.5051286,
+   "fees_open": 0.75,
+   "slippage_open": 0.33000000000000007,
+   "funding_settled": 0.0,
+   "reason": "mom15 +0.89%",
+   "engine_version": "v2",
+   "mmr_at_open": 0.0065,
+   "tier_at_open": 1,
+   "next_funding_time": 1798732800000,
+   "funding_interval_h": 8.0
   }
  ],
  "trades": [],
@@ -30,9 +72,9 @@
  "created": "2026-12-30T23:43:58.847239+00:00",
  "engine": "v2-migrated",
  "totals": {
-  "fees": 0.75,
+  "fees": 2.25,
   "funding": 0.0,
-  "slippage": 0.33000000000000007,
+  "slippage": 0.9900000000000002,
   "gross_pnl": 0.0,
   "net_pnl": 0.0
  }
