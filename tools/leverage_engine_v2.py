@@ -47,12 +47,24 @@ def mark_price(sym):
     d = httpget(f'https://www.okx.com/api/v5/public/mark-price?instType=SWAP&instId={sym}-USDT-SWAP')
     return float(d['data'][0]['markPx'])
 
+_candle_cache = {}
+
 def swap_candles(sym, bar='1m', n=100):
+    # OKX requires uppercase H/D/W (lowercase silently returns empty!)
+    bar = bar.replace('h','H').replace('d','D').replace('w','W') if any(x in bar for x in 'hHdDwW') else bar
+    key = (sym, bar, n)
+    c = _candle_cache.get(key)
+    if c and time.time() - c[0] < 55:
+        return c[1]
     d = httpget(f'https://www.okx.com/api/v5/market/candles?instId={sym}-USDT-SWAP&bar={bar}&limit={n}')
     rows = []
     for c in reversed(d['data']):
         rows.append({'ts': int(c[0]), 'o': float(c[1]), 'h': float(c[2]),
                      'l': float(c[3]), 'c': float(c[4]), 'vol': float(c[5])})
+    if rows:
+        _candle_cache[key] = (time.time(), rows)
+    elif c:
+        return c[1]
     return rows
 
 def funding_info(sym):
