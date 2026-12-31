@@ -41,7 +41,7 @@
    true
   ],
   [
-   "T5 net = gross - costs identity",
+   "T5 net = gross - fees - funding identity (slip embedded)",
    true
   ],
   [
@@ -62,6 +62,14 @@
   ],
   [
    "T8 migrated funding time tracked",
+   true
+  ],
+  [
+   "T9 cash conservation exact after funding+close",
+   true
+  ],
+  [
+   "T9 funding counted exactly once",
    true
   ]
  ]

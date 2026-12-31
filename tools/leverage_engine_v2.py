@@ -277,17 +277,30 @@ def settle_funding(led):
                         break
                 if row is None and hist:
                     row = hist[0]
-                if row:
-                    rate = row['realized']
-                    pay = pos['notional'] * rate
-                    if pos['side'] == 'short':
-                        pay = -pay
-                    pos['funding_settled'] += pay
-                    pos['margin'] -= pay
-                    led['totals']['funding'] += pay
-                    events.append({'pos': pos['id'], 'rate': rate, 'paid': round(pay, 4)})
                 interval_ms = pos.get('funding_interval_h', 8.0) * 3600000
                 while pos['next_funding_time'] <= now_ms:
+                    try:
+                        hist2 = funding_history(pos['sym'], 10)
+                        rowx = None
+                        for h in hist2:
+                            if abs(h['fundingTime'] - pos['next_funding_time']) < 60000:
+                                rowx = h
+                                break
+                        if rowx is not None:
+                            rate = rowx['realized']
+                            pay = pos['notional'] * rate
+                            if pos['side'] == 'short':
+                                pay = -pay
+                            pos['funding_settled'] += pay
+                            pos['margin'] -= pay
+                            led['totals']['funding'] += pay
+                            ev = {'pos': pos['id'], 'sym': pos['sym'], 'rate': rate,
+                                  'paid': round(pay, 4), 'settle_ts': pos['next_funding_time'],
+                                  'ts': nowiso()}
+                            events.append(ev)
+                            led.setdefault('funding_events', []).append(ev)
+                    except Exception:
+                        pass
                     pos['next_funding_time'] += interval_ms
             except Exception:
                 pass
@@ -303,8 +316,8 @@ def close_position(led, pos_id, price, reason=''):
         gross = upl(pos, fill)
         slip_cost = pos['notional'] * slip
         fee_close = pos['notional'] * TAKER_FEE
-        net = gross - fee_close - pos['fees_open'] - slip_cost - pos['slippage_open'] - pos['funding_settled']
-        ret_cash = pos['margin'] + gross - fee_close - slip_cost - pos['funding_settled']
+        net = gross - fee_close - pos['fees_open'] - pos['funding_settled']  # slippage embedded in slipped fills (inside gross)
+        ret_cash = pos['margin'] + gross - fee_close  # funding inside margin via settle; slippage inside gross via fills
         led['cash'] += max(ret_cash, 0)
         led['totals']['fees'] += fee_close
         led['totals']['slippage'] += slip_cost
@@ -334,7 +347,7 @@ def liquidate_position(led, pos, mark, when=None):
                 'margin_lost': round(loss, 4), 'upl_at_liq': round(u, 4),
                 'liq_fee': round(liq_fee, 4), 'funding_total': round(pos['funding_settled'], 4)})
     led['liquidations'].append(rec)
-    residual = pos['margin'] + u - liq_fee - pos['funding_settled']
+    residual = pos['margin'] + u - liq_fee  # funding already inside margin via settle
     if residual > 0:
         led['cash'] += residual
     return rec

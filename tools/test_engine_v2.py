@@ -49,7 +49,7 @@ pos5,_ = le.open_position(led5,'BTC','long',5,100,50000,'t5')
 tr = le.close_position(led5, pos5['id'], 50000, 'flat-close-test')
 check('T5 flat trade gross near zero', abs(tr['gross_pnl']) < 1.0)
 check('T5 flat trade net negative (fees+slip)', tr['net_pnl'] < 0)
-check('T5 net = gross - costs identity', abs(tr['net_pnl'] - (tr['gross_pnl'] - tr['fees_total'] - tr['slippage_total'] - tr['funding_total'])) < 0.01)
+check('T5 net = gross - fees - funding identity (slip embedded)', abs(tr['net_pnl'] - (tr['gross_pnl'] - tr['fees_total'] - tr['funding_total'])) < 0.01)
 
 # T6: ledger lock concurrency primitive exists
 check('T6 ledger lock contextmanager', hasattr(le, 'ledger_lock'))
@@ -65,7 +65,25 @@ mig = le.migrate_v1(led8)
 check('T8 migrated base_sz', abs(mig['positions'][0]['base_sz'] - 1200/157.0) < 0.01)
 check('T8 migrated funding time tracked', mig['positions'][0].get('next_funding_time') is not None)
 
+# T9: funding settled into margin must NOT double-count at close (cash conservation exact)
+led9 = le.load_ledger('T9'); led9['positions']=[]; led9['trades']=[]; led9['cash']=2000
+led9['totals']={'fees':0,'funding':0,'slippage':0,'gross_pnl':0,'net_pnl':0}
+pos9,_ = le.open_position(led9,'BTC','long',5,100,50000,'t9')
+cash_after_open = led9['cash']
+# simulate a funding receipt of +5 USD settled into margin (negative rate, long receives)
+pos9['margin'] += 5.0
+pos9['funding_settled'] -= 5.0
+tr9 = le.close_position(led9, pos9['id'], 50000, 'flat-after-funding')
+# cash conservation: final cash = cash_after_open + margin(405) + gross(~0) - close costs
+# equivalently: final - initial(2000) = +5 funding - all fees/slippage (gross ~0 on flat)
+delta = led9['cash'] - 2000
+expect = 5.0 - tr9['fees_total'] + tr9['gross_pnl']
+check('T9 cash conservation exact after funding+close', abs(delta - expect) < 0.02)
+check('T9 funding counted exactly once', abs((delta + tr9['fees_total'] - tr9['gross_pnl']) - 5.0) < 0.02)
+
 fails = [n for n,ok in PASS if not ok]
 print(f"\n{len(PASS)-len(fails)}/{len(PASS)} PASS" + (f" — FAILURES: {fails}" if fails else ""))
 json.dump({'results': PASS}, open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','05_EXPERIMENTS','engine-v2-regression-results.json'),'w'), indent=1)
 sys.exit(1 if fails else 0)
+
+
