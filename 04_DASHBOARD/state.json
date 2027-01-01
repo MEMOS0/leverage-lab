@@ -1,52 +1,52 @@
 {
- "ts": "2027-01-01T03:07:26.338583+00:00",
+ "ts": "2027-01-01T08:02:20.314380+00:00",
  "books": {
   "LL1": {
-   "cash": 1688.85,
-   "position_equity": 154.78,
-   "total": 1843.63,
-   "unrealized": 4.78,
-   "immediately_realizable": 1843.63,
-   "open": 1,
+   "cash": 1570.51,
+   "position_equity": 283.93,
+   "total": 1854.44,
+   "unrealized": -16.07,
+   "immediately_realizable": 1854.44,
+   "open": 2,
    "liqs": 0,
-   "trades": 29,
+   "trades": 31,
    "totals": {
-    "fees": 44.25,
+    "fees": 48.0,
     "funding": 0.0,
-    "slippage": 19.469999999999985,
-    "gross_pnl": -114.91579425020905,
-    "net_pnl": -162.37579425020908
+    "slippage": 21.119999999999976,
+    "gross_pnl": -79.51276029168753,
+    "net_pnl": -129.97276029168756
    }
   },
   "LL2": {
-   "cash": 2157.42,
-   "position_equity": 0.0,
-   "total": 2157.42,
-   "unrealized": 0.0,
-   "immediately_realizable": 2157.42,
-   "open": 0,
+   "cash": 2027.13,
+   "position_equity": 123.27,
+   "total": 2150.4,
+   "unrealized": 3.27,
+   "immediately_realizable": 2150.4,
+   "open": 1,
    "liqs": 0,
-   "trades": 16,
+   "trades": 20,
    "totals": {
-    "fees": 28.799999999999983,
+    "fees": 36.89999999999997,
     "funding": 0.0,
-    "slippage": 13.247999999999994,
-    "gross_pnl": 187.87761198085838,
-    "net_pnl": 155.76561198085844
+    "slippage": 16.973999999999997,
+    "gross_pnl": 185.6830165597164,
+    "net_pnl": 146.37101655971648
    }
   },
   "LL3": {
    "cash": 1599.4,
-   "position_equity": 389.09,
-   "total": 1988.49,
-   "unrealized": -12.71,
-   "immediately_realizable": 1988.49,
+   "position_equity": 389.58,
+   "total": 1988.98,
+   "unrealized": -13.85,
+   "immediately_realizable": 1988.98,
    "open": 1,
    "liqs": 0,
    "trades": 0,
    "totals": {
     "fees": 0.0,
-    "funding": -0.8971843897339199,
+    "funding": -1.7147094237659999,
     "slippage": 0.0,
     "gross_pnl": 0.0,
     "net_pnl": 0.0
@@ -87,10 +87,10 @@
    }
   }
  },
- "total_equity": 9946.39,
- "total_net_pnl": -30.77,
+ "total_equity": 9950.67,
+ "total_net_pnl": -7.76,
  "artifact_excess": 127.0,
- "total_equity_ex_artifact": 9819.39,
- "total_fees": 98.45,
- "total_funding": -0.9
+ "total_equity_ex_artifact": 9823.67,
+ "total_fees": 110.3,
+ "total_funding": -1.71
 }
