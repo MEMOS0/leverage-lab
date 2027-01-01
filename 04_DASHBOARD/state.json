@@ -1,46 +1,46 @@
 {
- "ts": "2027-01-01T02:14:49.266562+00:00",
+ "ts": "2027-01-01T03:07:26.338583+00:00",
  "books": {
   "LL1": {
-   "cash": 1728.44,
-   "position_equity": 142.06,
-   "total": 1870.51,
-   "unrealized": -7.94,
-   "immediately_realizable": 1870.51,
+   "cash": 1688.85,
+   "position_equity": 154.78,
+   "total": 1843.63,
+   "unrealized": 4.78,
+   "immediately_realizable": 1843.63,
    "open": 1,
    "liqs": 0,
-   "trades": 28,
+   "trades": 29,
    "totals": {
-    "fees": 42.75,
+    "fees": 44.25,
     "funding": 0.0,
-    "slippage": 18.809999999999988,
-    "gross_pnl": -76.82851222429345,
-    "net_pnl": -122.78851222429347
+    "slippage": 19.469999999999985,
+    "gross_pnl": -114.91579425020905,
+    "net_pnl": -162.37579425020908
    }
   },
   "LL2": {
-   "cash": 2127.21,
+   "cash": 2157.42,
    "position_equity": 0.0,
-   "total": 2127.21,
+   "total": 2157.42,
    "unrealized": 0.0,
-   "immediately_realizable": 2127.21,
+   "immediately_realizable": 2157.42,
    "open": 0,
    "liqs": 0,
-   "trades": 15,
+   "trades": 16,
    "totals": {
-    "fees": 26.999999999999986,
+    "fees": 28.799999999999983,
     "funding": 0.0,
-    "slippage": 12.419999999999995,
-    "gross_pnl": 155.8677331473162,
-    "net_pnl": 125.55573314731623
+    "slippage": 13.247999999999994,
+    "gross_pnl": 187.87761198085838,
+    "net_pnl": 155.76561198085844
    }
   },
   "LL3": {
    "cash": 1599.4,
-   "position_equity": 388.25,
-   "total": 1987.65,
-   "unrealized": -13.55,
-   "immediately_realizable": 1987.65,
+   "position_equity": 389.09,
+   "total": 1988.49,
+   "unrealized": -12.71,
+   "immediately_realizable": 1988.49,
    "open": 1,
    "liqs": 0,
    "trades": 0,
@@ -87,10 +87,10 @@
    }
   }
  },
- "total_equity": 9942.22,
- "total_net_pnl": -21.39,
+ "total_equity": 9946.39,
+ "total_net_pnl": -30.77,
  "artifact_excess": 127.0,
- "total_equity_ex_artifact": 9815.22,
- "total_fees": 95.15,
+ "total_equity_ex_artifact": 9819.39,
+ "total_fees": 98.45,
  "total_funding": -0.9
 }
