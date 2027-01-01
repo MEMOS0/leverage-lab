@@ -8,7 +8,7 @@
    "sym": "TAO",
    "side": "long",
    "leverage": 3,
-   "margin": 401.71470942376595,
+   "margin": 402.337709,
    "notional": 1200,
    "entry": 157.00233581999998,
    "liq": 105.45323555909998,
@@ -17,7 +17,7 @@
    "funding_paid": 0.0,
    "reason": "funding-carry -9.4bp/8h",
    "last_funding_ts": 1798674245.3332999,
-   "funding_settled": -1.7147094237659999,
+   "funding_settled": -2.337709,
    "engine_version": "v1-opened",
    "base_sz": 7.64319838767097,
    "fees_open": 0.6,
@@ -25,7 +25,7 @@
    "mmr_at_open": 0.0065,
    "tier_at_open": 1,
    "open_ts": 1798674245.333284,
-   "next_funding_time": 1798819200000.0,
+   "next_funding_time": 1798848000000.0,
    "funding_interval_h": 8.0
   }
  ],
@@ -35,7 +35,7 @@
  "engine": "v2-migrated",
  "totals": {
   "fees": 0.0,
-  "funding": -1.7147094237659999,
+  "funding": -2.3377,
   "slippage": 0.0,
   "gross_pnl": 0.0,
   "net_pnl": 0.0
@@ -64,6 +64,15 @@
    "paid": -0.8175,
    "settle_ts": 1798790400000.0,
    "ts": "2027-01-01T08:00:17.939800+00:00"
+  },
+  {
+   "pos": "LL3-1",
+   "sym": "TAO",
+   "rate": -0.000519202641668,
+   "paid": -0.623,
+   "settle_ts": 1798819200000.0,
+   "ts": "2027-01-01T17:10:36Z",
+   "note": "manual-catchup: 16:00 settlement skipped by daemon (rate row not yet published); engine fix applied"
   }
  ]
 }

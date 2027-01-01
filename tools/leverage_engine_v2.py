@@ -286,6 +286,10 @@ def settle_funding(led):
                             if abs(h['fundingTime'] - pos['next_funding_time']) < 60000:
                                 rowx = h
                                 break
+                        if rowx is None:
+                            # realized-rate row not yet published for this settlement;
+                            # do not advance next_funding_time — retry next loop iteration
+                            break
                         if rowx is not None:
                             rate = rowx['realized']
                             pay = pos['notional'] * rate
