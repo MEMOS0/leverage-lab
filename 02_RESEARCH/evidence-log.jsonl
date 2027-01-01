@@ -229,3 +229,32 @@
 {"ts": "2027-01-01T19:57:29.562628+00:00", "type": "close", "book": "LL1", "sym": "NEAR", "net_pnl": 7.85, "reason": "time-stop 2h", "ret_pct_margin": 5.2}
 {"ts": "2027-01-01T20:16:59.600397+00:00", "type": "open", "book": "LL1", "sym": "NEAR", "side": "short", "leverage": 10, "margin": 150, "entry": 2.659415, "liq_est": 2.90674, "reason": "mom15 -1.08%"}
 {"ts": "2027-01-01T20:16:59.921373+00:00", "type": "open", "book": "LL2", "sym": "STRK", "side": "long", "leverage": 15, "margin": 120, "entry": 0.079208, "liq_est": 0.074482, "reason": "cascade-fade -1.95%/5m"}
+{"ts": "2027-01-01T20:54:49.064361+00:00", "type": "open", "book": "LL4", "sym": "SOL", "side": "short", "leverage": 100, "margin": 20, "entry": 60.221928, "liq_est": 60.553149, "reason": "degen-burst -0.56%/3m"}
+{"ts": "2027-01-01T21:07:24.561593+00:00", "type": "close", "book": "LL1", "sym": "ZEC", "net_pnl": 9.36, "reason": "time-stop 2h", "ret_pct_margin": 6.2}
+{"ts": "2027-01-01T21:07:27.594524+00:00", "type": "open", "book": "LL4", "sym": "ETH", "side": "short", "leverage": 100, "margin": 20, "entry": 1593.751731, "liq_est": 1602.517366, "reason": "degen-burst -0.54%/3m"}
+{"ts": "2027-01-01T21:08:36.994666+00:00", "type": "open", "book": "LL4", "sym": "BTC", "side": "short", "leverage": 100, "margin": 20, "entry": 48441.56317, "liq_est": 48707.991767, "reason": "degen-burst -0.65%/3m"}
+{"ts": "2027-01-01T21:09:43.714330+00:00", "type": "open", "book": "LL1", "sym": "ETH", "side": "short", "leverage": 10, "margin": 150, "entry": 1587.270724, "liq_est": 1738.855078, "reason": "mom15 -0.83%"}
+{"ts": "2027-01-01T21:10:52.595904+00:00", "type": "open", "book": "LL1", "sym": "BTC", "side": "short", "leverage": 10, "margin": 150, "entry": 48309.469578, "liq_est": 52923.023923, "reason": "mom15 -0.85%"}
+{"ts": "2027-01-01T21:10:52.768018+00:00", "type": "open", "book": "LL2", "sym": "TAO", "side": "long", "leverage": 15, "margin": 120, "entry": 150.304562, "liq_est": 141.33639, "reason": "cascade-fade -1.27%/5m"}
+{"ts": "2027-01-01T21:14:19.550520+00:00", "type": "close", "book": "LL2", "sym": "STRK", "net_pnl": -41.02, "reason": "sl -1.5%", "ret_pct_margin": -34.2}
+{"ts": "2027-01-01T21:16:37.055055+00:00", "type": "close", "book": "LL2", "sym": "TAO", "net_pnl": -38.79, "reason": "sl -1.5%", "ret_pct_margin": -32.3}
+{"ts": "2027-01-01T21:16:37.189530+00:00", "type": "open", "book": "LL2", "sym": "TAO", "side": "long", "leverage": 15, "margin": 120, "entry": 147.283867, "liq_est": 138.49593, "reason": "cascade-fade -2.18%/5m"}
+{"ts": "2027-01-01T21:16:37.194190+00:00", "type": "close", "book": "LL3", "sym": "TAO", "net_pnl": -73.63, "reason": "sl -6% carry-gone-wrong", "ret_pct_margin": -18.3}
+{"ts": "2027-01-01T21:16:39.636262+00:00", "type": "open", "book": "LL3", "sym": "ALGO", "side": "long", "leverage": 3, "margin": 400, "entry": 0.110123, "liq_est": 0.074186, "reason": "funding-carry -2.2bp/8h"}
+{"ts": "2027-01-01T21:18:55.958084+00:00", "type": "close", "book": "LL1", "sym": "NEAR", "net_pnl": 32.82, "reason": "tp +2%", "ret_pct_margin": 21.9}
+{"ts": "2027-01-01T21:18:58.203354+00:00", "type": "close", "book": "LL4", "sym": "SOL", "net_pnl": 29.02, "reason": "tp +1% (100x: +100% margin)", "ret_pct_margin": 145.1}
+{"ts": "2027-01-01T21:18:58.203576+00:00", "type": "close", "book": "LL4", "sym": "ETH", "net_pnl": 23.29, "reason": "tp +1% (100x: +100% margin)", "ret_pct_margin": 116.4}
+{"ts": "2027-01-01T21:20:07.184958+00:00", "type": "close", "book": "LL4", "sym": "BTC", "net_pnl": 17.87, "reason": "tp +1% (100x: +100% margin)", "ret_pct_margin": 89.4}
+{"ts": "2027-01-01T21:20:07.336822+00:00", "type": "open", "book": "LL4", "sym": "BTC", "side": "short", "leverage": 100, "margin": 20, "entry": 47931.51623, "liq_est": 48195.139569, "reason": "degen-burst -0.89%/3m"}
+{"ts": "2027-01-01T21:38:27.016614+00:00", "type": "open", "book": "LL1", "sym": "ZEC", "side": "long", "leverage": 10, "margin": 150, "entry": 1009.662077, "liq_est": 913.239348, "reason": "mom15 +0.87%"}
+{"ts": "2027-01-01T21:41:53.904138+00:00", "type": "open", "book": "LL2", "sym": "STRK", "side": "long", "leverage": 15, "margin": 120, "entry": 0.076178, "liq_est": 0.071632, "reason": "cascade-fade -1.34%/5m"}
+{"ts": "2027-01-01T21:51:05.223965+00:00", "type": "close", "book": "LL4", "sym": "BTC", "net_pnl": 11.74, "reason": "time-stop 30min", "ret_pct_margin": 58.7}
+{"ts": "2027-01-01T22:16:14.538946+00:00", "type": "close", "book": "LL2", "sym": "STRK", "net_pnl": -35.23, "reason": "sl -1.5%", "ret_pct_margin": -29.4}
+{"ts": "2027-01-01T22:16:14.702917+00:00", "type": "open", "book": "LL2", "sym": "STRK", "side": "long", "leverage": 15, "margin": 120, "entry": 0.074797, "liq_est": 0.070334, "reason": "cascade-fade -1.29%/5m"}
+{"ts": "2027-01-01T22:17:23.284243+00:00", "type": "close", "book": "LL2", "sym": "TAO", "net_pnl": -13.26, "reason": "time-stop 1h", "ret_pct_margin": -11.0}
+{"ts": "2027-01-01T22:21:57.457537+00:00", "type": "close", "book": "LL2", "sym": "STRK", "net_pnl": 28.65, "reason": "tp +1.5%", "ret_pct_margin": 23.9}
+{"ts": "2027-01-01T22:42:32.825462+00:00", "type": "open", "book": "LL2", "sym": "STRK", "side": "long", "leverage": 15, "margin": 120, "entry": 0.073837, "liq_est": 0.069431, "reason": "cascade-fade -1.76%/5m"}
+{"ts": "2027-01-01T22:42:35.146453+00:00", "type": "open", "book": "LL4", "sym": "BTC", "side": "short", "leverage": 100, "margin": 20, "entry": 47455.95894, "liq_est": 47716.966714, "reason": "degen-burst -0.65%/3m"}
+{"ts": "2027-01-01T23:06:37.026154+00:00", "type": "close", "book": "LL1", "sym": "ETH", "net_pnl": 28.2, "reason": "tp +2%", "ret_pct_margin": 18.8}
+{"ts": "2027-01-01T23:08:54.176876+00:00", "type": "close", "book": "LL1", "sym": "BTC", "net_pnl": 29.09, "reason": "tp +2%", "ret_pct_margin": 19.4}
+{"ts": "2027-01-01T23:13:31.427891+00:00", "type": "close", "book": "LL4", "sym": "BTC", "net_pnl": 1.7, "reason": "time-stop 30min", "ret_pct_margin": 8.5}
