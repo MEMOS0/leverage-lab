@@ -333,3 +333,13 @@
 {"ts": "2027-01-02T15:28:44.725960+00:00", "type": "close", "book": "LL1", "sym": "ZEC", "net_pnl": -36.0, "reason": "time-stop 2h", "ret_pct_margin": -24.0}
 {"ts": "2027-01-02T15:28:44.891175+00:00", "type": "open", "book": "LL1", "sym": "ETH", "side": "short", "leverage": 10, "margin": 150, "entry": 1486.76284, "liq_est": 1628.748691, "reason": "mom15 -1.02%"}
 {"ts": "2027-01-02T15:40:13.876461+00:00", "type": "close", "book": "LL4", "sym": "ETH", "net_pnl": 23.75, "reason": "tp +1% (100x: +100% margin)", "ret_pct_margin": 118.7}
+{"ts": "2027-01-02T15:51:39.763925+00:00", "type": "open", "book": "LL4", "sym": "BTC", "side": "long", "leverage": 100, "margin": 20, "entry": 46618.38132, "liq_est": 46361.980223, "reason": "degen-burst 0.53%/3m"}
+{"ts": "2027-01-02T15:53:57.072757+00:00", "type": "close", "book": "LL1", "sym": "NEAR", "net_pnl": 34.93, "reason": "tp +2%", "ret_pct_margin": 23.3}
+{"ts": "2027-01-02T16:00:26.781100+00:00", "type": "funding-settlement", "book": "LL3", "pos": "LL3-3", "sym": "TAO", "rate": -0.0003708522566494, "paid": -0.445, "settle_ts": 1798905600000}
+{"ts": "2027-01-02T16:05:26.148256+00:00", "type": "open", "book": "LL1", "sym": "NEAR", "side": "long", "leverage": 10, "margin": 150, "entry": 2.519554, "liq_est": 2.285236, "reason": "mom15 +0.88%"}
+{"ts": "2027-01-02T16:08:51.758705+00:00", "type": "close", "book": "LL1", "sym": "BTC", "net_pnl": -16.43, "reason": "time-stop 2h", "ret_pct_margin": -11.0}
+{"ts": "2027-01-02T16:16:54.886814+00:00", "type": "open", "book": "LL4", "sym": "ETH", "side": "short", "leverage": 100, "margin": 20, "entry": 1494.791428, "liq_est": 1503.012781, "reason": "degen-burst -0.5%/3m"}
+{"ts": "2027-01-02T16:22:38.465941+00:00", "type": "close", "book": "LL4", "sym": "BTC", "net_pnl": 3.44, "reason": "time-stop 30min", "ret_pct_margin": 17.2}
+{"ts": "2027-01-02T16:28:20.455961+00:00", "type": "open", "book": "LL1", "sym": "ZEC", "side": "short", "leverage": 10, "margin": 150, "entry": 910.639615, "liq_est": 997.605698, "reason": "mom15 -0.8%"}
+{"ts": "2027-01-02T16:36:21.328702+00:00", "type": "open", "book": "LL2", "sym": "STRK", "side": "long", "leverage": 15, "margin": 120, "entry": 0.072127, "liq_est": 0.067823, "reason": "cascade-fade -1.64%/5m"}
+{"ts": "2027-01-02T16:47:52.057094+00:00", "type": "close", "book": "LL4", "sym": "ETH", "net_pnl": 2.61, "reason": "time-stop 30min", "ret_pct_margin": 13.0}

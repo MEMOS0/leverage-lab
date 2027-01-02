@@ -8,7 +8,7 @@
    "sym": "TAO",
    "side": "long",
    "leverage": 3,
-   "margin": 400.26186958880305,
+   "margin": 400.7068922967823,
    "notional": 1200,
    "base_sz": 8.13228517213337,
    "entry": 147.59039736,
@@ -16,12 +16,12 @@
    "open_ts": 1798860071.0870743,
    "fees_open": 0.6,
    "slippage_open": 0.24720000000000003,
-   "funding_settled": -0.26186958880308,
+   "funding_settled": -0.70689229678236,
    "reason": "funding-carry -8.2bp/8h",
    "engine_version": "v2",
    "mmr_at_open": 0.0065,
    "tier_at_open": 1,
-   "next_funding_time": 1798905600000,
+   "next_funding_time": 1798934400000.0,
    "funding_interval_h": 8.0
   }
  ],
@@ -94,7 +94,7 @@
  "engine": "v2-migrated",
  "totals": {
   "fees": 2.4,
-  "funding": -2.80432531516192,
+  "funding": -3.2493480231412,
   "slippage": 0.9888000000000001,
   "gross_pnl": -149.5669869647524,
   "net_pnl": -149.42452223839354
@@ -150,6 +150,14 @@
    "settle_ts": 1798876800000.0,
    "ts": "2027-01-02T08:22:46Z",
    "note": "manual-catchup3: 08:00 settlement skipped \u2014 exception path advanced nft without settling; engine patched to advance only on success"
+  },
+  {
+   "pos": "LL3-3",
+   "sym": "TAO",
+   "rate": -0.0003708522566494,
+   "paid": -0.445,
+   "settle_ts": 1798905600000,
+   "ts": "2027-01-02T16:00:26.781100+00:00"
   }
  ]
 }

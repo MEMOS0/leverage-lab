@@ -7,4 +7,9 @@ while True:
         print(time.strftime('%H:%M', time.gmtime()), (r.stdout.strip().splitlines() or ['?'])[-1], flush=True)
     except Exception as e:
         print('err', str(e)[:80], flush=True)
+    try:
+        r2 = subprocess.run([sys.executable, 'tools/postexit_tracker.py'], capture_output=True, text=True, timeout=120)
+        print(time.strftime('%H:%M', time.gmtime()), (r2.stdout.strip().splitlines() or ['?'])[-1], flush=True)
+    except Exception as e:
+        print('err2', str(e)[:80], flush=True)
     time.sleep(900)
