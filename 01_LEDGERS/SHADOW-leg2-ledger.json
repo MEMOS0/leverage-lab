@@ -1,0 +1,22 @@
+{
+ "book": "SHADOW-leg2-fade",
+ "start": 10000.0,
+ "equity": 10000.0,
+ "positions": [
+  {
+   "print_id": "NEAR-2027-01-02 15:00 UTC",
+   "sym": "NEAR",
+   "entry": 2.525,
+   "btc_entry": 46961.5,
+   "open_ts": 1798910780.8174279,
+   "opened": "2027-01-02T17:26:21Z",
+   "beta": 1.029,
+   "print_close": 2.526,
+   "slice": 200.0,
+   "lev": 3,
+   "leg": "fade-short"
+  }
+ ],
+ "closed": [],
+ "created": "2027-01-02T17:26:20Z"
+}

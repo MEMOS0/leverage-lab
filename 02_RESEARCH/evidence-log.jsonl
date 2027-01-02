@@ -343,3 +343,5 @@
 {"ts": "2027-01-02T16:28:20.455961+00:00", "type": "open", "book": "LL1", "sym": "ZEC", "side": "short", "leverage": 10, "margin": 150, "entry": 910.639615, "liq_est": 997.605698, "reason": "mom15 -0.8%"}
 {"ts": "2027-01-02T16:36:21.328702+00:00", "type": "open", "book": "LL2", "sym": "STRK", "side": "long", "leverage": 15, "margin": 120, "entry": 0.072127, "liq_est": 0.067823, "reason": "cascade-fade -1.64%/5m"}
 {"ts": "2027-01-02T16:47:52.057094+00:00", "type": "close", "book": "LL4", "sym": "ETH", "net_pnl": 2.61, "reason": "time-stop 30min", "ret_pct_margin": 13.0}
+{"ts": "2027-01-02T16:51:15.923145+00:00", "type": "close", "book": "LL2", "sym": "STRK", "net_pnl": -33.32, "reason": "sl -1.5%", "ret_pct_margin": -27.8}
+{"ts": "2027-01-02T16:51:16.099029+00:00", "type": "open", "book": "LL2", "sym": "STRK", "side": "long", "leverage": 15, "margin": 120, "entry": 0.070896, "liq_est": 0.066666, "reason": "cascade-fade -1.46%/5m"}
