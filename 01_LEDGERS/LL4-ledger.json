@@ -1,6 +1,6 @@
 {
  "book": "LL4",
- "cash": 1977.633507876643,
+ "cash": 1988.3766217117402,
  "start": 2000.0,
  "positions": [],
  "trades": [
@@ -380,6 +380,35 @@
    "slippage_total": 1.2,
    "funding_total": 0.0,
    "close_reason": "time-stop 30min"
+  },
+  {
+   "id": "LL4-27",
+   "sym": "ETH",
+   "side": "short",
+   "leverage": 100,
+   "margin": 20,
+   "notional": 2000,
+   "base_sz": 1.3399257681124466,
+   "entry": 1492.172214,
+   "opened": "2027-01-02T15:23:04.488552+00:00",
+   "open_ts": 1798903384.4885685,
+   "fees_open": 1.0,
+   "slippage_open": 0.6000000000000001,
+   "funding_settled": 0.0,
+   "reason": "degen-burst -0.54%/3m",
+   "engine_version": "v2",
+   "mmr_at_open": 0.004,
+   "tier_at_open": 1,
+   "next_funding_time": 1798934400000,
+   "funding_interval_h": 8.0,
+   "closed": "2027-01-02T15:40:13.876436+00:00",
+   "exit": 1472.961756,
+   "gross_pnl": 25.7483,
+   "net_pnl": 23.7483,
+   "fees_total": 2.0,
+   "slippage_total": 1.2,
+   "funding_total": 0.0,
+   "close_reason": "tp +1% (100x: +100% margin)"
   }
  ],
  "liquidations": [
@@ -706,15 +735,42 @@
    "upl_at_liq": -11.0,
    "liq_fee": 1.0052,
    "funding_total": 0.0
+  },
+  {
+   "id": "LL4-26",
+   "sym": "ETH",
+   "side": "short",
+   "leverage": 100,
+   "margin": 20,
+   "notional": 2000,
+   "base_sz": 1.3377389536205906,
+   "entry": 1494.611482,
+   "opened": "2027-01-02T15:08:13.927304+00:00",
+   "open_ts": 1798902493.9273224,
+   "fees_open": 1.0,
+   "slippage_open": 0.6000000000000001,
+   "funding_settled": 0.0,
+   "reason": "degen-burst -0.66%/3m",
+   "engine_version": "v2",
+   "mmr_at_open": 0.004,
+   "tier_at_open": 1,
+   "next_funding_time": 1798934400000,
+   "funding_interval_h": 8.0,
+   "liquidated_at": "2027-01-02T15:10:24.692206+00:00",
+   "liq_mark": 1502.8318451510002,
+   "margin_lost": 20,
+   "upl_at_liq": -11.0,
+   "liq_fee": 1.0052,
+   "funding_total": 0.0
   }
  ],
  "created": "2026-12-30T23:43:58.848796+00:00",
  "engine": "v2-migrated",
  "totals": {
-  "fees": 38.0,
+  "fees": 41.0,
   "funding": 0.0,
-  "slippage": 22.80000000000001,
-  "gross_pnl": 27.623088076643715,
-  "net_pnl": 1.6283062266433852
+  "slippage": 24.600000000000016,
+  "gross_pnl": 42.37140026174103,
+  "net_pnl": 13.371420061740697
  }
 }
