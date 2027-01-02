@@ -1,30 +1,8 @@
 {
  "book": "LL2",
- "cash": 1868.019172159684,
+ "cash": 1984.3415687976744,
  "start": 2000.0,
- "positions": [
-  {
-   "id": "LL2-33",
-   "sym": "STRK",
-   "side": "long",
-   "leverage": 15,
-   "margin": 120,
-   "notional": 1800,
-   "base_sz": 24383.63587103766,
-   "entry": 0.07383697859999999,
-   "opened": "2027-01-01T22:42:32.825442+00:00",
-   "open_ts": 1798843352.8254564,
-   "fees_open": 0.9,
-   "slippage_open": 0.414,
-   "funding_settled": 0.0,
-   "reason": "cascade-fade -1.76%/5m",
-   "engine_version": "v2",
-   "mmr_at_open": 0.0065,
-   "tier_at_open": 1,
-   "next_funding_time": 1798862400000,
-   "funding_interval_h": 4.0
-  }
- ],
+ "positions": [],
  "trades": [
   {
    "id": "LL2-1",
@@ -953,16 +931,45 @@
    "slippage_total": 0.828,
    "funding_total": 0.0,
    "close_reason": "tp +1.5%"
+  },
+  {
+   "id": "LL2-33",
+   "sym": "STRK",
+   "side": "long",
+   "leverage": 15,
+   "margin": 120,
+   "notional": 1800,
+   "base_sz": 24383.63587103766,
+   "entry": 0.07383697859999999,
+   "opened": "2027-01-01T22:42:32.825442+00:00",
+   "open_ts": 1798843352.8254564,
+   "fees_open": 0.9,
+   "slippage_open": 0.414,
+   "funding_settled": 0.0,
+   "reason": "cascade-fade -1.76%/5m",
+   "engine_version": "v2",
+   "mmr_at_open": 0.0065,
+   "tier_at_open": 1,
+   "next_funding_time": 1798862400000,
+   "funding_interval_h": 4.0,
+   "closed": "2027-01-01T23:43:16.399390+00:00",
+   "exit": 0.0737230398,
+   "gross_pnl": -2.7776,
+   "net_pnl": -4.5776,
+   "fees_total": 1.8,
+   "slippage_total": 0.828,
+   "funding_total": 0.0,
+   "close_reason": "time-stop 1h"
   }
  ],
  "liquidations": [],
  "created": "2026-12-30T23:43:58.847970+00:00",
  "engine": "v2-migrated",
  "totals": {
-  "fees": 58.499999999999936,
+  "fees": 59.399999999999935,
   "funding": 0.0,
-  "slippage": 26.910000000000032,
-  "gross_pnl": 48.17517215968738,
-  "net_pnl": -12.736827840312557
+  "slippage": 27.324000000000034,
+  "gross_pnl": 45.39756879767781,
+  "net_pnl": -17.31443120232212
  }
 }

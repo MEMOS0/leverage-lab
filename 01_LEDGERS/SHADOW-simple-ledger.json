@@ -218,6 +218,30 @@
    "print_close": 39.83,
    "slice": 200.0,
    "lev": 3
+  },
+  {
+   "print_id": "DOGE-2027-01-01 22:00 UTC",
+   "sym": "DOGE",
+   "entry": 0.04371,
+   "btc_entry": 47159.0,
+   "open_ts": 1798846316.7304215,
+   "opened": "2027-01-01T23:31:57Z",
+   "beta": 0.955,
+   "print_close": 0.04379,
+   "slice": 200.0,
+   "lev": 3
+  },
+  {
+   "print_id": "AVAX-2027-01-01 22:00 UTC",
+   "sym": "AVAX",
+   "entry": 5.384,
+   "btc_entry": 47161.4,
+   "open_ts": 1798846316.7304215,
+   "opened": "2027-01-01T23:31:57Z",
+   "beta": 0.858,
+   "print_close": 5.43,
+   "slice": 200.0,
+   "lev": 3
   }
  ],
  "closed": [],

@@ -179,7 +179,14 @@ def migrate_v1(led):
         if 'next_funding_time' not in pos:
             try:
                 fi = funding_info(pos['sym'])
-                pos['next_funding_time'] = fi['nextFundingTime']
+                interval_ms = fi['interval_h'] * 3600000
+                # anchor to first settlement strictly AFTER position open, so that
+                # any settlements between open and now are caught up by the settle loop
+                open_ms = pos.get('open_ts', time.time()) * 1000
+                nft = fi['nextFundingTime']
+                while nft - interval_ms > open_ms:
+                    nft -= interval_ms
+                pos['next_funding_time'] = nft
                 pos['funding_interval_h'] = fi['interval_h']
             except Exception:
                 pos['next_funding_time'] = None
