@@ -310,9 +310,10 @@ def settle_funding(led):
                                   'ts': nowiso()}
                             events.append(ev)
                             led.setdefault('funding_events', []).append(ev)
+                            # advance only on successful settlement; exceptions retry next loop
+                            pos['next_funding_time'] += interval_ms
                     except Exception:
                         pass
-                    pos['next_funding_time'] += interval_ms
             except Exception:
                 pass
     return events

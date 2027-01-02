@@ -1,72 +1,72 @@
 {
- "ts": "2027-01-02T01:15:53.517758+00:00",
+ "ts": "2027-01-02T08:22:54.013808+00:00",
  "books": {
   "LL1": {
-   "cash": 1433.96,
-   "position_equity": 468.96,
-   "total": 1902.92,
-   "unrealized": 18.96,
-   "immediately_realizable": 1902.92,
-   "open": 3,
+   "cash": 1733.77,
+   "position_equity": 295.8,
+   "total": 2029.56,
+   "unrealized": -4.2,
+   "immediately_realizable": 2029.56,
+   "open": 2,
    "liqs": 0,
-   "trades": 49,
+   "trades": 60,
    "totals": {
-    "fees": 75.75,
+    "fees": 91.5,
     "funding": 0.0,
-    "slippage": 33.32999999999991,
-    "gross_pnl": -38.30950499745592,
-    "net_pnl": -115.7695049974559
+    "slippage": 40.25999999999988,
+    "gross_pnl": 127.245009975908,
+    "net_pnl": 33.28500997590803
    }
   },
   "LL2": {
-   "cash": 1984.34,
+   "cash": 2008.8,
    "position_equity": 0.0,
-   "total": 1984.34,
+   "total": 2008.8,
    "unrealized": 0.0,
-   "immediately_realizable": 1984.34,
+   "immediately_realizable": 2008.8,
    "open": 0,
    "liqs": 0,
-   "trades": 33,
+   "trades": 35,
    "totals": {
-    "fees": 59.399999999999935,
+    "fees": 62.99999999999993,
     "funding": 0.0,
-    "slippage": 27.324000000000034,
-    "gross_pnl": 45.39756879767781,
-    "net_pnl": -17.31443120232212
+    "slippage": 28.98000000000004,
+    "gross_pnl": 73.45452065573653,
+    "net_pnl": 7.142520655736604
    }
   },
   "LL3": {
-   "cash": 1525.77,
-   "position_equity": 340.88,
-   "total": 1866.65,
-   "unrealized": -59.53,
-   "immediately_realizable": 1866.65,
+   "cash": 1449.98,
+   "position_equity": 374.5,
+   "total": 1824.48,
+   "unrealized": -26.02,
+   "immediately_realizable": 1824.48,
    "open": 1,
    "liqs": 0,
-   "trades": 1,
+   "trades": 2,
    "totals": {
-    "fees": 1.2,
-    "funding": -2.54245572635884,
-    "slippage": 0.49440000000000006,
-    "gross_pnl": -74.7708823737423,
-    "net_pnl": -73.63317337374228
+    "fees": 2.4,
+    "funding": -2.80432531516192,
+    "slippage": 0.9888000000000001,
+    "gross_pnl": -149.5669869647524,
+    "net_pnl": -149.42452223839354
    }
   },
   "LL4": {
-   "cash": 2013.0,
+   "cash": 2000.0,
    "position_equity": 0.0,
-   "total": 2013.0,
+   "total": 2000.0,
    "unrealized": 0.0,
-   "immediately_realizable": 2013.0,
+   "immediately_realizable": 2000.0,
    "open": 0,
-   "liqs": 10,
+   "liqs": 11,
    "trades": 12,
    "totals": {
-    "fees": 34.0,
+    "fees": 35.0,
     "funding": 0.0,
-    "slippage": 20.400000000000006,
-    "gross_pnl": 56.983929097911506,
-    "net_pnl": 34.99954394791118
+    "slippage": 21.000000000000007,
+    "gross_pnl": 45.983929097911385,
+    "net_pnl": 22.994345597911057
    }
   },
   "LL5": {
@@ -87,10 +87,10 @@
    }
   }
  },
- "total_equity": 9746.9,
- "total_net_pnl": -191.73,
+ "total_equity": 9842.83,
+ "total_net_pnl": -106.02,
  "artifact_excess": 127.0,
- "total_equity_ex_artifact": 9619.9,
- "total_fees": 178.75,
- "total_funding": -2.54
+ "total_equity_ex_artifact": 9715.83,
+ "total_fees": 200.3,
+ "total_funding": -2.8
 }

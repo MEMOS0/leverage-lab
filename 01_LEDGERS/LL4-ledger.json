@@ -1,6 +1,6 @@
 {
  "book": "LL4",
- "cash": 2013.004745597911,
+ "cash": 1999.9995472479109,
  "start": 2000.0,
  "positions": [],
  "trades": [
@@ -623,15 +623,42 @@
    "upl_at_liq": -11.0,
    "liq_fee": 1.0052,
    "funding_total": 0.0
+  },
+  {
+   "id": "LL4-23",
+   "sym": "ETH",
+   "side": "short",
+   "leverage": 100,
+   "margin": 20,
+   "notional": 2000,
+   "base_sz": 1.316447697532977,
+   "entry": 1518.784228,
+   "opened": "2027-01-02T05:27:47.791359+00:00",
+   "open_ts": 1798867667.7913764,
+   "fees_open": 1.0,
+   "slippage_open": 0.6000000000000001,
+   "funding_settled": 0.0,
+   "reason": "degen-burst -0.84%/3m",
+   "engine_version": "v2",
+   "mmr_at_open": 0.004,
+   "tier_at_open": 1,
+   "next_funding_time": 1798905600000,
+   "funding_interval_h": 8.0,
+   "liquidated_at": "2027-01-02T05:54:34.824222+00:00",
+   "liq_mark": 1527.137541254,
+   "margin_lost": 20,
+   "upl_at_liq": -11.0,
+   "liq_fee": 1.0052,
+   "funding_total": 0.0
   }
  ],
  "created": "2026-12-30T23:43:58.848796+00:00",
  "engine": "v2-migrated",
  "totals": {
-  "fees": 34.0,
+  "fees": 35.0,
   "funding": 0.0,
-  "slippage": 20.400000000000006,
-  "gross_pnl": 56.983929097911506,
-  "net_pnl": 34.99954394791118
+  "slippage": 21.000000000000007,
+  "gross_pnl": 45.983929097911385,
+  "net_pnl": 22.994345597911057
  }
 }

@@ -1,27 +1,27 @@
 {
  "book": "LL3",
- "cash": 1525.7668266262576,
+ "cash": 1449.9754777616063,
  "start": 2000.0,
  "positions": [
   {
-   "id": "LL3-2",
-   "sym": "ALGO",
+   "id": "LL3-3",
+   "sym": "TAO",
    "side": "long",
    "leverage": 3,
-   "margin": 400.2047557263588,
+   "margin": 400.26186958880305,
    "notional": 1200,
-   "base_sz": 10899.182561307902,
-   "entry": 0.1101226806,
-   "opened": "2027-01-01T21:16:39.636239+00:00",
-   "open_ts": 1798838199.6362545,
+   "base_sz": 8.13228517213337,
+   "entry": 147.59039736,
+   "opened": "2027-01-02T03:21:11.087058+00:00",
+   "open_ts": 1798860071.0870743,
    "fees_open": 0.6,
    "slippage_open": 0.24720000000000003,
-   "funding_settled": -0.20475572635883998,
-   "reason": "funding-carry -2.2bp/8h",
+   "funding_settled": -0.26186958880308,
+   "reason": "funding-carry -8.2bp/8h",
    "engine_version": "v2",
    "mmr_at_open": 0.0065,
    "tier_at_open": 1,
-   "next_funding_time": 1798876800000,
+   "next_funding_time": 1798905600000,
    "funding_interval_h": 8.0
   }
  ],
@@ -58,17 +58,46 @@
    "slippage_total": 0.2472,
    "funding_total": -2.3377,
    "close_reason": "sl -6% carry-gone-wrong"
+  },
+  {
+   "id": "LL3-2",
+   "sym": "ALGO",
+   "side": "long",
+   "leverage": 3,
+   "margin": 400.2047557263588,
+   "notional": 1200,
+   "base_sz": 10899.182561307902,
+   "entry": 0.1101226806,
+   "opened": "2027-01-01T21:16:39.636239+00:00",
+   "open_ts": 1798838199.6362545,
+   "fees_open": 0.6,
+   "slippage_open": 0.24720000000000003,
+   "funding_settled": -0.20475572635883998,
+   "reason": "funding-carry -2.2bp/8h",
+   "engine_version": "v2",
+   "mmr_at_open": 0.0065,
+   "tier_at_open": 1,
+   "next_funding_time": 1798876800000,
+   "funding_interval_h": 8.0,
+   "closed": "2027-01-02T03:21:08.574634+00:00",
+   "exit": 0.10325872432,
+   "gross_pnl": -74.7961,
+   "net_pnl": -75.7913,
+   "fees_total": 1.2,
+   "slippage_total": 0.4944,
+   "funding_total": -0.2048,
+   "close_reason": "sl -6% carry-gone-wrong"
   }
  ],
  "liquidations": [],
  "created": "2026-12-30T23:43:58.848434+00:00",
  "engine": "v2-migrated",
  "totals": {
-  "fees": 1.2,
-  "funding": -2.54245572635884,
-  "slippage": 0.49440000000000006,
-  "gross_pnl": -74.7708823737423,
-  "net_pnl": -73.63317337374228
+  "fees": 2.4,
+  "funding": -2.80432531516192,
+  "slippage": 0.9888000000000001,
+  "gross_pnl": -149.5669869647524,
+  "net_pnl": -149.42452223839354
  },
  "funding_events": [
   {
@@ -112,6 +141,15 @@
    "settle_ts": 1798848000000.0,
    "ts": "2027-01-02T01:15:34Z",
    "note": "manual-catchup2: 00:00 settlement skipped \u2014 nft init path set to 08:00 post-midnight"
+  },
+  {
+   "pos": "LL3-3",
+   "sym": "TAO",
+   "rate": -0.0002182246573359,
+   "paid": -0.2619,
+   "settle_ts": 1798876800000.0,
+   "ts": "2027-01-02T08:22:46Z",
+   "note": "manual-catchup3: 08:00 settlement skipped \u2014 exception path advanced nft without settling; engine patched to advance only on success"
   }
  ]
 }
